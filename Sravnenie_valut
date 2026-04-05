@@ -1,0 +1,33 @@
+valuts = {'1':{'name':'usd', 'value': 80.33}, 
+        '2':{'name':'euro', 'value': 92.55}, 
+        '3':{'name':'uan', 'value': 11.67}}
+
+while True:
+    print('--Сравнение валют--')
+    print('1- Доллар')
+    print('2- Евро ')
+    print('3- Юань')
+    print('4- Выход')
+
+    choice1 = input('Введите цифру первой валюты: ')
+
+    if choice1 == '4':
+        print('Вы вышли из программы')
+        break
+
+    choice2 = input('Введите 2 валюту: ')
+
+    value1 = valuts[choice1]['value']
+    value2 = valuts[choice2]['value']
+    name1 = valuts[choice1]['name']
+    name2 = valuts[choice2]['name']
+
+    if value1 > value2:
+        print(f'{name1} дороже  {name2} на: {value1 - value2}руб')
+    
+    elif value1 < value2:
+        print(f'{name2} дороже {name1} на: {value2  - value1}руб')
+    
+    else:
+        print('Валюты равны')
+        continue
